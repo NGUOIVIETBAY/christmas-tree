@@ -19,14 +19,14 @@ body{
 
 div{ transform-style:preserve-3d; }
 
-/* ===== SCENE ===== */
+
 .scene{
   position:relative;
   width:18em;
   height:26em;
 }
 
-/* ===== TREE ===== */
+
 .tree{
   position:relative;
   width:100%;
@@ -50,7 +50,7 @@ div{ transform-style:preserve-3d; }
   animation: twinkle 2s infinite alternate;
 }
 
-/* ===== TOP ROTATING STAR ===== */
+
 .top-star{
   position:absolute;
   left:50%;
@@ -70,7 +70,7 @@ div{ transform-style:preserve-3d; }
   animation: spinStar 4s linear infinite;
 }
 
-/* ===== LIGHTS ===== */
+
 .light{
   position:absolute;
   left:50%;
@@ -81,7 +81,7 @@ div{ transform-style:preserve-3d; }
   animation: blink 1.2s infinite alternate;
 }
 
-/* ===== SNOW ===== */
+
 .snow{
   position:fixed;
   inset:0;
@@ -100,7 +100,7 @@ div{ transform-style:preserve-3d; }
   animation: fall linear infinite;
 }
 
-/* ===== ANIMATION ===== */
+
 @keyframes spinTree{
   to{ transform: rotateY(360deg); }
 }
@@ -129,10 +129,10 @@ div{ transform-style:preserve-3d; }
 
 <div class="scene">
 
-  <!-- TOP STAR -->
+
   <div class="top-star"></div>
 
-  <!-- TREE -->
+ 
   <div class="tree">
     <script>
       const stars = 220;
@@ -151,7 +151,6 @@ div{ transform-style:preserve-3d; }
         `);
       }
 
-      /* LIGHTS */
       const lights = 60;
       for(let i=0;i<lights;i++){
         const y = (i/lights)*24;
@@ -174,7 +173,7 @@ div{ transform-style:preserve-3d; }
   </div>
 </div>
 
-<!-- SNOW -->
+
 <div class="snow">
   <script>
     const flakes = 140;
@@ -192,3 +191,4 @@ div{ transform-style:preserve-3d; }
 
 </body>
 </html>
+
